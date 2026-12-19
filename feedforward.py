@@ -5,7 +5,7 @@ from person1 import relu, sigmoid, softmax, load_and_preprocess
 class NeuralNetwork:
     def __init__(self, layer_sizes, activation="relu", seed=42):
         self.layer_sizes = layer_sizes
-        self.activation = activation.lower()
+        self.activation = activation.lower().strip()
         self.num_layers = len(layer_sizes) - 1
         self.weights = []
         self.biases = []
